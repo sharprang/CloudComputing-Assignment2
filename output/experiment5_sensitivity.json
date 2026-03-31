@@ -1,0 +1,210 @@
+{
+  "authority_heavy": {
+    "weights": {
+      "authority": 0.7,
+      "compliance": 0.1,
+      "content": 0.1,
+      "diversity": 0.05,
+      "hub": 0.05
+    },
+    "top_10_urls": [
+      "https://data.gov/",
+      "https://www.nasa.gov/",
+      "https://github.com/",
+      "https://www.nih.gov/",
+      "https://stackoverflow.com/",
+      "https://en.wikipedia.org/wiki/Machine_learning",
+      "https://en.wikipedia.org/wiki/Google",
+      "https://www.cdc.gov/",
+      "https://scholar.google.com/",
+      "https://en.wikipedia.org/wiki/PageRank"
+    ],
+    "avg_authority": 0.35580388081327785,
+    "avg_content": 0.65,
+    "unique_domains": 8,
+    "overlap_with_balanced": null
+  },
+  "compliance_heavy": {
+    "weights": {
+      "authority": 0.2,
+      "compliance": 0.5,
+      "content": 0.1,
+      "diversity": 0.1,
+      "hub": 0.1
+    },
+    "top_10_urls": [
+      "https://data.gov/",
+      "https://www.nasa.gov/",
+      "https://www.nih.gov/",
+      "https://www.usa.gov/",
+      "https://stackoverflow.com/",
+      "https://github.com/",
+      "https://www.cdc.gov/",
+      "https://scholar.google.com/",
+      "https://arxiv.org/",
+      "https://www.w3.org/"
+    ],
+    "avg_authority": 0.3341423806566687,
+    "avg_content": 0.5,
+    "unique_domains": 10,
+    "overlap_with_balanced": null
+  },
+  "content_heavy": {
+    "weights": {
+      "authority": 0.2,
+      "compliance": 0.15,
+      "content": 0.45,
+      "diversity": 0.1,
+      "hub": 0.1
+    },
+    "top_10_urls": [
+      "https://data.gov/",
+      "https://en.wikipedia.org/wiki/Machine_learning",
+      "https://en.wikipedia.org/wiki/Google",
+      "https://en.wikipedia.org/wiki/PageRank",
+      "https://en.wikipedia.org/wiki/Web_crawler",
+      "https://en.wikipedia.org/wiki/Search_engine",
+      "https://www.nasa.gov/",
+      "https://www.nih.gov/",
+      "https://www.usa.gov/",
+      "https://stackoverflow.com/"
+    ],
+    "avg_authority": 0.3102660360102406,
+    "avg_content": 0.75,
+    "unique_domains": 6,
+    "overlap_with_balanced": null
+  },
+  "balanced": {
+    "weights": {
+      "authority": 0.4,
+      "compliance": 0.25,
+      "content": 0.15,
+      "diversity": 0.1,
+      "hub": 0.1
+    },
+    "top_10_urls": [
+      "https://data.gov/",
+      "https://www.nasa.gov/",
+      "https://www.nih.gov/",
+      "https://github.com/",
+      "https://stackoverflow.com/",
+      "https://www.usa.gov/",
+      "https://www.cdc.gov/",
+      "https://en.wikipedia.org/wiki/Machine_learning",
+      "https://en.wikipedia.org/wiki/Google",
+      "https://scholar.google.com/"
+    ],
+    "avg_authority": 0.34914567627359777,
+    "avg_content": 0.6,
+    "unique_domains": 9,
+    "overlap_with_balanced": 10
+  },
+  "diversity_heavy": {
+    "weights": {
+      "authority": 0.2,
+      "compliance": 0.15,
+      "content": 0.1,
+      "diversity": 0.45,
+      "hub": 0.1
+    },
+    "top_10_urls": [
+      "https://data.gov/",
+      "https://www.nasa.gov/",
+      "https://www.nih.gov/",
+      "https://www.usa.gov/",
+      "https://stackoverflow.com/",
+      "https://github.com/",
+      "https://www.cdc.gov/",
+      "https://scholar.google.com/",
+      "https://arxiv.org/",
+      "https://www.w3.org/"
+    ],
+    "avg_authority": 0.3341423806566687,
+    "avg_content": 0.5,
+    "unique_domains": 10,
+    "overlap_with_balanced": 8
+  },
+  "equal": {
+    "weights": {
+      "authority": 0.2,
+      "compliance": 0.2,
+      "content": 0.2,
+      "diversity": 0.2,
+      "hub": 0.2
+    },
+    "top_10_urls": [
+      "https://data.gov/",
+      "https://www.nasa.gov/",
+      "https://www.usa.gov/",
+      "https://www.nih.gov/",
+      "https://stackoverflow.com/",
+      "https://github.com/",
+      "https://www.cdc.gov/",
+      "https://developer.mozilla.org/en-US/",
+      "https://www.w3.org/",
+      "https://arxiv.org/"
+    ],
+    "avg_authority": 0.31892187355948937,
+    "avg_content": 0.5,
+    "unique_domains": 10,
+    "overlap_with_balanced": 7
+  },
+  "_overlap_matrix": [
+    [
+      10,
+      7,
+      7,
+      9,
+      7,
+      6
+    ],
+    [
+      7,
+      10,
+      5,
+      8,
+      10,
+      9
+    ],
+    [
+      7,
+      5,
+      10,
+      7,
+      5,
+      5
+    ],
+    [
+      9,
+      8,
+      7,
+      10,
+      8,
+      7
+    ],
+    [
+      7,
+      10,
+      5,
+      8,
+      10,
+      9
+    ],
+    [
+      6,
+      9,
+      5,
+      7,
+      9,
+      10
+    ]
+  ],
+  "_config_names": [
+    "authority_heavy",
+    "compliance_heavy",
+    "content_heavy",
+    "balanced",
+    "diversity_heavy",
+    "equal"
+  ]
+}

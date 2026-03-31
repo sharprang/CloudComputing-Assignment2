@@ -1,0 +1,902 @@
+[
+  {
+    "url": "https://en.wikipedia.org/",
+    "domain": "https://en.wikipedia.org",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.nytimes.com/",
+    "domain": "https://www.nytimes.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": true
+  },
+  {
+    "url": "https://www.bbc.com/",
+    "domain": "https://www.bbc.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": true
+  },
+  {
+    "url": "https://www.reuters.com/",
+    "domain": "https://www.reuters.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.theguardian.com/",
+    "domain": "https://www.theguardian.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://edition.cnn.com/",
+    "domain": "https://edition.cnn.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": true
+  },
+  {
+    "url": "https://www.washingtonpost.com/",
+    "domain": "https://www.washingtonpost.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.nasa.gov/",
+    "domain": "https://www.nasa.gov",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.nih.gov/",
+    "domain": "https://www.nih.gov",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.cdc.gov/",
+    "domain": "https://www.cdc.gov",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://arxiv.org/",
+    "domain": "https://arxiv.org",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": 15,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.nature.com/",
+    "domain": "https://www.nature.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": true
+  },
+  {
+    "url": "https://www.science.org/",
+    "domain": "https://www.science.org",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": true
+  },
+  {
+    "url": "https://github.com/",
+    "domain": "https://github.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://stackoverflow.com/",
+    "domain": "https://stackoverflow.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://developer.mozilla.org/",
+    "domain": "https://developer.mozilla.org",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://docs.python.org/",
+    "domain": "https://docs.python.org",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.w3.org/",
+    "domain": "https://www.w3.org",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.reddit.com/",
+    "domain": "https://www.reddit.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://medium.com/",
+    "domain": "https://medium.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.forbes.com/",
+    "domain": "https://www.forbes.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://techcrunch.com/",
+    "domain": "https://techcrunch.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": true
+  },
+  {
+    "url": "https://arstechnica.com/",
+    "domain": "https://arstechnica.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.wired.com/",
+    "domain": "https://www.wired.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.theatlantic.com/",
+    "domain": "https://www.theatlantic.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.economist.com/",
+    "domain": "https://www.economist.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.bloomberg.com/",
+    "domain": "https://www.bloomberg.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": true
+  },
+  {
+    "url": "https://apnews.com/",
+    "domain": "https://apnews.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.npr.org/",
+    "domain": "https://www.npr.org",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": true
+  },
+  {
+    "url": "https://www.pbs.org/",
+    "domain": "https://www.pbs.org",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": false,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.smithsonianmag.com/",
+    "domain": "https://www.smithsonianmag.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.britannica.com/",
+    "domain": "https://www.britannica.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.sciencedirect.com/",
+    "domain": "https://www.sciencedirect.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.springer.com/",
+    "domain": "https://www.springer.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.ieee.org/",
+    "domain": "https://www.ieee.org",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://dev.to/",
+    "domain": "https://dev.to",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://news.ycombinator.com/",
+    "domain": "https://news.ycombinator.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": 30,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.quora.com/",
+    "domain": "https://www.quora.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": true,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.goodreads.com/",
+    "domain": "https://www.goodreads.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": false,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.imdb.com/",
+    "domain": "https://www.imdb.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.amazon.com/",
+    "domain": "https://www.amazon.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.ebay.com/",
+    "domain": "https://www.ebay.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.walmart.com/",
+    "domain": "https://www.walmart.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.target.com/",
+    "domain": "https://www.target.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.etsy.com/",
+    "domain": "https://www.etsy.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.alibaba.com/",
+    "domain": "https://www.alibaba.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": true,
+      "Google-Extended": false,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.zillow.com/",
+    "domain": "https://www.zillow.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.yelp.com/",
+    "domain": "https://www.yelp.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": true
+  },
+  {
+    "url": "https://www.tripadvisor.com/",
+    "domain": "https://www.tripadvisor.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": true,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.booking.com/",
+    "domain": "https://www.booking.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://twitter.com/",
+    "domain": "https://twitter.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": true,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.facebook.com/",
+    "domain": "https://www.facebook.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": true
+  },
+  {
+    "url": "https://www.linkedin.com/",
+    "domain": "https://www.linkedin.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": true
+  },
+  {
+    "url": "https://www.instagram.com/",
+    "domain": "https://www.instagram.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": true
+  },
+  {
+    "url": "https://www.youtube.com/",
+    "domain": "https://www.youtube.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.tiktok.com/",
+    "domain": "https://www.tiktok.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": true
+  },
+  {
+    "url": "https://www.pinterest.com/",
+    "domain": "https://www.pinterest.com",
+    "gptbot_allowed": false,
+    "all_crawlers": {
+      "GPTBot": false,
+      "ChatGPT-User": false,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": true,
+    "blocks_all_ai": true
+  },
+  {
+    "url": "https://www.tumblr.com/",
+    "domain": "https://www.tumblr.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": false,
+      "CCBot": false,
+      "anthropic-ai": false
+    },
+    "crawl_delay": 1,
+    "blocks_any_ai": true,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://wordpress.org/",
+    "domain": "https://wordpress.org",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  },
+  {
+    "url": "https://www.blogger.com/",
+    "domain": "https://www.blogger.com",
+    "gptbot_allowed": true,
+    "all_crawlers": {
+      "GPTBot": true,
+      "ChatGPT-User": true,
+      "Google-Extended": true,
+      "CCBot": true,
+      "anthropic-ai": true
+    },
+    "crawl_delay": null,
+    "blocks_any_ai": false,
+    "blocks_all_ai": false
+  }
+]

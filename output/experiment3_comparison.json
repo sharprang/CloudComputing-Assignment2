@@ -1,0 +1,170 @@
+{
+  "pure_pagerank": [
+    {
+      "url": "https://data.gov/",
+      "score": 1.0
+    },
+    {
+      "url": "https://www.nasa.gov/",
+      "score": 0.5124621505724238
+    },
+    {
+      "url": "https://github.com/",
+      "score": 0.412258245021314
+    },
+    {
+      "url": "https://www.nih.gov/",
+      "score": 0.37227691827961407
+    },
+    {
+      "url": "https://stackoverflow.com/",
+      "score": 0.3658307008895273
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Machine_learning",
+      "score": 0.2338464696703965
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Google",
+      "score": 0.17515634539131078
+    },
+    {
+      "url": "https://scholar.google.com/",
+      "score": 0.17046752727317543
+    },
+    {
+      "url": "https://www.cdc.gov/",
+      "score": 0.16798976485441103
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/PageRank",
+      "score": 0.14775068618060536
+    }
+  ],
+  "pagerank_filtered": [
+    {
+      "url": "https://data.gov/",
+      "score": 1.0
+    },
+    {
+      "url": "https://www.nasa.gov/",
+      "score": 0.5124621505724238
+    },
+    {
+      "url": "https://github.com/",
+      "score": 0.412258245021314
+    },
+    {
+      "url": "https://www.nih.gov/",
+      "score": 0.37227691827961407
+    },
+    {
+      "url": "https://stackoverflow.com/",
+      "score": 0.3658307008895273
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Machine_learning",
+      "score": 0.2338464696703965
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Google",
+      "score": 0.17515634539131078
+    },
+    {
+      "url": "https://scholar.google.com/",
+      "score": 0.17046752727317543
+    },
+    {
+      "url": "https://www.cdc.gov/",
+      "score": 0.16798976485441103
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/PageRank",
+      "score": 0.14775068618060536
+    }
+  ],
+  "composite": [
+    {
+      "url": "https://data.gov/",
+      "score": 0.8839564408619546
+    },
+    {
+      "url": "https://www.nasa.gov/",
+      "score": 0.6819320394762837
+    },
+    {
+      "url": "https://www.nih.gov/",
+      "score": 0.6156435888878995
+    },
+    {
+      "url": "https://github.com/",
+      "score": 0.603283684515582
+    },
+    {
+      "url": "https://stackoverflow.com/",
+      "score": 0.5943438533868828
+    },
+    {
+      "url": "https://www.usa.gov/",
+      "score": 0.5408007896468554
+    },
+    {
+      "url": "https://www.cdc.gov/",
+      "score": 0.529587671314288
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Machine_learning",
+      "score": 0.5242584248143483
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Google",
+      "score": 0.5017605438406987
+    },
+    {
+      "url": "https://scholar.google.com/",
+      "score": 0.4985518075232568
+    }
+  ],
+  "composite_filtered": [
+    {
+      "url": "https://data.gov/",
+      "score": 0.8839564408619546
+    },
+    {
+      "url": "https://www.nasa.gov/",
+      "score": 0.6819320394762837
+    },
+    {
+      "url": "https://www.nih.gov/",
+      "score": 0.6156435888878995
+    },
+    {
+      "url": "https://github.com/",
+      "score": 0.603283684515582
+    },
+    {
+      "url": "https://stackoverflow.com/",
+      "score": 0.5943438533868828
+    },
+    {
+      "url": "https://www.usa.gov/",
+      "score": 0.5408007896468554
+    },
+    {
+      "url": "https://www.cdc.gov/",
+      "score": 0.529587671314288
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Machine_learning",
+      "score": 0.5242584248143483
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Google",
+      "score": 0.5017605438406987
+    },
+    {
+      "url": "https://scholar.google.com/",
+      "score": 0.4985518075232568
+    }
+  ]
+}

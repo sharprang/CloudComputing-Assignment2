@@ -1,0 +1,8 @@
+build/
+data/
+cpp/eigen/
+output/*.csv
+__pycache__/
+*.pyc
+.vs/
+*.exe
