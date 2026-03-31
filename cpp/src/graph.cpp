@@ -4,6 +4,9 @@
 #include <iostream>
 #include <algorithm>
 
+using namespace std;
+using namespace Eigen;
+
 int Graph::get_or_create_id(int original_id) {
     auto it = original_to_internal.find(original_id);
     if (it != original_to_internal.end()) {
@@ -15,17 +18,17 @@ int Graph::get_or_create_id(int original_id) {
     return new_id;
 }
 
-void Graph::load_from_file(const std::string& path) {
-    std::ifstream file(path);
+void Graph::load_from_file(const string& path) {
+    ifstream file(path);
     if (!file.is_open()) {
-        throw std::runtime_error("Cannot open file: " + path);
+        throw runtime_error("Cannot open file: " + path);
     }
 
-    std::vector<std::pair<int, int>> edges;
-    std::string line;
-    while (std::getline(file, line)) {
+    vector<pair<int, int>> edges;
+    string line;
+    while (getline(file, line)) {
         if (line.empty() || line[0] == '#') continue;
-        std::istringstream iss(line);
+        istringstream iss(line);
         int from_id, to_id;
         if (iss >> from_id >> to_id) {
             int u = get_or_create_id(from_id);
@@ -50,26 +53,26 @@ void Graph::load_from_file(const std::string& path) {
         }
     }
 
-    std::cout << "Loaded graph: " << num_nodes << " nodes, "
-              << num_edges << " edges, "
-              << dangling_nodes.size() << " dangling nodes" << std::endl;
+    cout << "Loaded graph: " << num_nodes << " nodes, "
+         << num_edges << " edges, "
+         << dangling_nodes.size() << " dangling nodes" << endl;
 }
 
-Eigen::SparseMatrix<double> Graph::build_hyperlink_matrix() const {
+SparseMatrix<double> Graph::build_hyperlink_matrix() const {
     // H[j][i] = 1/out_degree(i) if edge i->j exists
-    typedef Eigen::Triplet<double> T;
-    std::vector<T> triplets;
+    typedef Triplet<double> T;
+    vector<T> triplets;
     triplets.reserve(num_edges);
 
     for (int i = 0; i < num_nodes; i++) {
-        if (out_degree[i] == 0) continue;  // dangling node, skip
+        if (out_degree[i] == 0) continue;
         double weight = 1.0 / out_degree[i];
         for (int j : adj_list[i]) {
-            triplets.emplace_back(j, i, weight);  // H[j][i]
+            triplets.emplace_back(j, i, weight);
         }
     }
 
-    Eigen::SparseMatrix<double> H(num_nodes, num_nodes);
+    SparseMatrix<double> H(num_nodes, num_nodes);
     H.setFromTriplets(triplets.begin(), triplets.end());
     return H;
 }
